@@ -1,0 +1,25 @@
+{
+  "name": "ccw-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CCW 前端：Vue 3 + Vite + Tailwind CSS 单页应用",
+  "author": "<YOUR NAME>",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vue-tsc": "^3.1.4"
+  }
+}
